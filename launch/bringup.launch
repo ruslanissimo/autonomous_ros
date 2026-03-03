@@ -1,0 +1,7 @@
+<launch>
+    <arg name="explore_time" default="3600.0" />  
+    <arg name="relocate_time" default="7200.0" />  
+    <include file="$(find project)/launch/explore.launch"/>
+    <include file="$(find project)/launch/relocate.launch" launch-prefix="bash -c 'sleep $(arg explore_time); $0 $@' "/>
+    <include file="$(find project)/launch/navigate.launch" launch-prefix="bash -c 'sleep $(arg relocate_time); $0 $@' "/>
+</launch>

@@ -1,0 +1,11 @@
+odom_frame_id: odom
+odom_model_type: diff-corrected
+base_frame_id: base_link
+update_min_d: 0.1
+update_min_a: 0.2
+min_particles: 500
+global_frame_id: map
+tf_broadcast: true
+initial_pose_x: 0.0
+initial_pose_y: 0.0
+initial_pose_a: 0.0
